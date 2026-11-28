@@ -1,0 +1,18 @@
+[package]
+name = "rustcii"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Turn words into ASCII art posters, right from your terminal"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/LinarkDMC/rustcii"
+keywords = ["ascii", "ascii-art", "poster", "cli", "terminal"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
